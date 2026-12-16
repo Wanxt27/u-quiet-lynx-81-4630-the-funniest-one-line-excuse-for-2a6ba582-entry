@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const excuse =
-  "I hit snooze because my public personality is still downloading, and nobody wants me at 87%.";
+  "I hit snooze for nine more minutes because my public personality is still downloading, and nobody wants me at 87%.";
 
 function checkLine(line: string): void {
   if (line.trim().length === 0) throw new Error("the excuse is empty");
